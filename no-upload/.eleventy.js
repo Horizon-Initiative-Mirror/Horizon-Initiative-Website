@@ -1,5 +1,5 @@
 // .eleventy.js
-const navigationPlugin = require("@11ty/eleventy-navigation");
+import navigationPlugin from "@11ty/eleventy-navigation";
 
 export default function (eleventyConfig) {
   // Pass-through copy
