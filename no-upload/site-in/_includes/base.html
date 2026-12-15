@@ -17,6 +17,11 @@
       <!--<a href="/resume">My Resume (Web Version)</a>-->
       <a href="/settings">Settings</a>
       <a href="/contact-me">Contact Me</a>
+      {% for item in collections.all | eleventyNavigation %}
+        <a href="{{ item.url | url }}">
+          {{ item.title }}
+        </a>
+      {% endfor %}
       <a href="https://cloud.disroot.org/apps/forms/s/6mTSiw3d9wrijziHRWzo7Ca3">Feedback Form</a>
       <a href="https://git.disroot.org/Horizon-Initiative/Horizon-Initiative-Website">Git Repository (You can make issues here if you want too!)</a>
     </div>
