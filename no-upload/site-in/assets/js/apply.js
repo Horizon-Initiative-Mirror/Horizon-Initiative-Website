@@ -40,5 +40,8 @@ function userSettingsFromForm() {
             location.reload();
         };
 
-window.addEventListener("load", handlePageLoad());
+// window.addEventListener("load", handlePageLoad());
+
+handlePageLoad();
+
 // @license-end
