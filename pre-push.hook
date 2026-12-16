@@ -16,6 +16,8 @@ case $EXIT_CODE in
     ;;
     1)
     dialog --infobox "Skipping Neocities push!" 0 0
+    sleep 1
+    clear
     ;;
     *)
     clear
